@@ -13,5 +13,6 @@ defmodule WiseHomex.VacancyAccountPayment do
     field :vat_amount, WiseHomex.QuantityType
     field :accounting_date, :date
     field :excluded, :boolean
+    field :external_reference, :string
   end
 end

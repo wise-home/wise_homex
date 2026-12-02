@@ -12,5 +12,8 @@ defmodule WiseHomex.AccountPayment do
     field :excluded, :boolean
     field :q_total_amount, WiseHomex.QuantityType
     field :q_vat_amount, WiseHomex.QuantityType
+    field :period_from, :date
+    field :period_to, :date
+    field :external_reference, :string
   end
 end
