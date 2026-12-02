@@ -434,7 +434,7 @@ endpoints = [
     type: "utility-readings"
   },
   %{
-    endpoints: [:update],
+    endpoints: [:create, :update, :delete],
     model: WiseHomex.VacancyAccountPayment,
     name_plural: "vacancy_account_payments",
     name_singular: "vacancy_account_payment",
