@@ -353,6 +353,8 @@ defmodule WiseHomex.ApiClientBehaviour do
   @callback delete_utility_reading(Config.t(), id) :: response
 
   # Account Payment
+  @callback create_vacancy_account_payment(Config.t(), attributes, relationships, query) :: response
+  @callback delete_vacancy_account_payment(Config.t(), id) :: response
   @callback update_vacancy_account_payment(Config.t(), id, attributes, relationships, query) :: response
 
   # Wmbus Cache
