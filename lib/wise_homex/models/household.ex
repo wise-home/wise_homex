@@ -33,6 +33,7 @@ defmodule WiseHomex.Household do
     field :standard_dk_sort, :integer
     field :business, :boolean
     field :taxable, :boolean
+    field :vat_exempt, :boolean
     field :excluded, :boolean
     field :hidden, :boolean
 
