@@ -54,12 +54,19 @@ defmodule WiseHomex.StatementConfig do
     field :treat_replaced_hcas_as_foreign, :boolean
     field :inform_admin_about_approval_via_email, :boolean
     field :language, :string
+    field :vat_exempt_settlement, :string
+    field :show_vat_exempt_label, :boolean
   end
 
   @doc """
   Available values for :language, which overrides the language of every tenancy statement PDF when set
   """
   def language_options(), do: ["da", "en"]
+
+  @doc """
+  Available values for :vat_exempt_settlement: whether VAT-exempt households are settled incl. or excl. VAT
+  """
+  def vat_exempt_settlement_options(), do: ["including_vat", "excluding_vat"]
 
   @doc """
   Available values for :pdf_naming_scheme
