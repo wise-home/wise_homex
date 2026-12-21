@@ -20,5 +20,6 @@ defmodule WiseHomex.Gateway do
     field :skip_offline_report, :boolean
     field :activated, :boolean
     field :moria_topic_id, :integer
+    field :moria_topic_status, :string
   end
 end
