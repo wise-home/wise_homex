@@ -19,5 +19,6 @@ defmodule WiseHomex.Gateway do
     field :enabled_modules, {:array, :string}, default: []
     field :skip_offline_report, :boolean
     field :activated, :boolean
+    field :moria_topic_id, :integer
   end
 end
